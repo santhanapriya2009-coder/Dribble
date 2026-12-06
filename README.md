@@ -155,7 +155,8 @@ Publish the website in the LocalHost.
 ```
 
 ## OUTPUT:
-c:\Users\acer\Pictures\Screenshots\Screenshot 2026-12-06 130254.png
+<img width="988" height="733" alt="Screenshot 2026-12-06 130254" src="https://github.com/user-attachments/assets/0d533835-ca8b-443a-a53c-b86633fef362" />
+
 
 ## RESULT:
 The Project for responsive web design using Bootstrap is completed successfully.
